@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Everyday Words</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="header-left">
+      <button id="backBtn" class="btn btn-secondary btn-small" type="button">
+        ← もどる
+      </button>
+    </div>
+    <h1 id="titleText">Everyday Words</h1>
+    <div class="header-right">
+      <button id="homeBtn" class="btn btn-home btn-small" type="button">
+        ホーム
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="screen-home" class="screen active">
+      <div id="unitGrid" class="unit-grid"></div>
+      <p id="loadError" class="error-text" style="display:none;">
+        Could not load units. Please try again later.
+      </p>
+    </section>
+
+    <section id="screen-flashcards" class="screen">
+      <div class="flashcard-container">
+
+        <button id="flashcardPlayBtn" class="btn btn-primary" type="button">
+            🔊 もう1回聞く
+        </button>
+        <p>ことばを声に出して言ってみよう！</p>
+        <div class="progress-text" id="flashcardProgress"></div>
+
+        <div class="flashcard-carousel">
+          <button id="flashcardPrevBtn" class="btn btn-secondary btn-icon arrow-btn" type="button">
+            ←
+          </button>
+          
+          <div class="image-frame">
+            <img id="flashcardImage" alt="Flashcard image" />
+          </div>
+
+          <button id="flashcardNextBtn" class="btn btn-secondary btn-icon arrow-btn" type="button">
+            →
+          </button>
+        </div>
+
+        <div class="flashcard-info">
+          <div class="flashcard-word" id="flashcardWord"></div>
+          
+        </div>
+
+        <div class="mt-12">
+          <button id="flashcardStartGameBtn" class="btn btn-primary" type="button" disabled>
+            ゲームをはじめる
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="game-header-line">
+        <span id="gameQuestionCounter"></span>
+        <button id="gamePlaySentenceBtn" class="btn btn-primary btn-small" type="button">
+          🔊 もう1回聞く
+        </button>
+      </div>
+      <div class="game-main">
+        <div id="gamePrompt" class="center"></div>
+        <div id="gameFeedback" class="feedback"></div>
+        <div class="option-grid" id="gameOptionsGrid"></div>
+        <button id="gameNextPhaseBtn" class="btn btn-primary" type="button" style="display:none;">
+          つぎ→
+        </button>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="screen">
+      <p>絵を見て、質問に答えよう。</p>
+      
+      <div id="quizImageContainer" class="quiz-image-container"></div>
+
+      <div class="quiz-questions-card">
+        <ol id="quizQuestionList">
+          </ol>
+      </div>
+
+      <div id="quizHintBox" class="quiz-hint-box" style="display:none;">
+        <span class="hint-icon">💡</span>
+        <span id="quizHintText"></span>
+      </div>
+
+      <div class="mt-12">
+        <button id="quizNextBtn" class="btn btn-primary" type="button">
+          つぎ→
+        </button>
+      </div>
+    </section>
+
+    <section id="screen-script" class="screen">
+      <p>自分の答えを入れて、セリフを作ろう。できたら「つぎ」へ進もう。</p>
+      <div class="script-image-wrapper" id="scriptImageWrapper" style="display:none;">
+        <img id="scriptImage" alt="Conversation Scene" />
+      </div>
+
+      <div class="script-card" id="scriptContainer">
+        </div>
+
+      <p class="mt-8" id="scriptInstruction">答えをタイピングするか、下からえらぼう。</p>
+      <div id="choiceRow" class="choice-row"></div>
+
+      <div class="mt-12">
+        <button id="scriptNextBtn" class="btn btn-primary" type="button" disabled>
+          つぎ→
+        </button>
+      </div>
+    </section>
+
+    <section id="screen-conversation" class="screen">
+      <div class="conversation-instructions">
+        セリフを1文ずつ、コーチと2回リピーティングしよう。 その後、セリフを見ないで会話をしてみよう！
+      </div>
+      
+      <div class="script-image-wrapper" id="conversationImageWrapper" style="display:none;">
+        <img id="conversationImage" alt="Conversation Scene" />
+      </div>
+      
+      <div class="script-card conversation-script" id="conversationContainer">
+        </div>
+
+      <div class="mt-12 row space-between">
+        <button id="editScriptBtn" class="btn btn-secondary" type="button">
+          ✏️ セリフを直す
+        </button>
+        <button id="backToHomeBtn" class="btn btn-primary" type="button">
+          ホームへもどる
+        </button>
+      </div>
+    </section>
+  </main>
+<script src="app.js"></script>
+</body>
+</html>

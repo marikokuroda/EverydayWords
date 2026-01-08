@@ -1,0 +1,399 @@
+{
+  "units": [
+    {
+      "id": "1",
+      "name": "Greetings",
+      "icon": "👋",
+      "optionBank": [
+        {
+          "id": "hello",
+          "word": "Hello.",
+          "label": "hello",
+          "image": "images/unit1/hello.png",
+          "wordAudio": "audio/unit1/hello.wav"
+        },
+        {
+          "id": "goodbye",
+          "word": "Goodbye.",
+          "label": "goodbye",
+          "image": "images/unit1/goodbye.png",
+          "wordAudio": "audio/unit1/goodbye.wav"
+        },
+        {
+          "id": "good-morning",
+          "word": "Good morning.",
+          "label": "good morning",
+          "image": "images/unit1/good-morning.png",
+          "wordAudio": "audio/unit1/good-morning.wav"
+        },
+        {
+          "id": "good-evening",
+          "word": "Good evening.",
+          "label": "good evening",
+          "image": "images/unit1/good-evening.png",
+          "wordAudio": "audio/unit1/good-evening.wav"
+        },
+        {
+          "id": "good-night",
+          "word": "Good night.",
+          "label": "good night",
+          "image": "images/unit1/good-night.png",
+          "wordAudio": "audio/unit1/good-night.wav"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-hello",
+          "sentenceAudio": "audio/unit1/hello.wav",
+          "correctOptionId": "hello"
+        },
+        {
+          "id": "q-goodbye",
+          "sentenceAudio": "audio/unit1/goodbye.wav",
+          "correctOptionId": "goodbye"
+        },
+        {
+          "id": "q-good-morning",
+          "sentenceAudio": "audio/unit1/good-morning.wav",
+          "correctOptionId": "good-morning"
+        },
+        {
+          "id": "q-good-evening",
+          "sentenceAudio": "audio/unit1/good-evening.wav",
+          "correctOptionId": "good-evening"
+        },
+        {
+          "id": "q-good-night",
+          "sentenceAudio": "audio/unit1/good-night.wav",
+          "correctOptionId": "good-night"
+        }
+      ],
+      "quizPhase": {
+        "images": [
+          "images/unit1/scene-part-1.png",
+          "images/unit1/scene-part-2.jpg",
+          "images/unit1/scene-part-3.png"
+        ],
+        "questions": [
+          "PICTURE 1: What is the man saying?",
+          "PICTURE 2: What is the woman saying?",
+          "PICTURE 3: What is the girl saying?"
+        ]
+        },
+      "conversation": {
+        "script": [
+          {
+            "speaker": "Coach",
+            "text": "In the morning, we say..."
+          },
+          {
+            "speaker": "Student",
+            "text": "[word_choice]"
+          },
+          {
+            "speaker": "Coach",
+            "text": "In the evening, we say..."
+          },
+          {
+            "speaker": "Student",
+            "text": "[word_choice]"
+          },
+          {
+            "speaker": "Coach",
+            "text": "At night, we say..."
+          },
+          {
+            "speaker": "Student",
+            "text": "[word_choice]"
+          }
+        ],
+        "answerBanks": {
+          "word_choice": [
+            "Hello.",
+            "Goodbye.",
+            "Good morning.",
+            "Good evening.",
+            "Good night."
+          ]
+        }
+      }
+    },
+    {
+      "id": "2",
+      "name": "Things in the Classroom",
+      "icon": "🏫",
+      "optionBank": [
+        {
+          "id": "book",
+          "word": "book",
+          "label": "book",
+          "image": "images/unit2/book.jpg",
+          "wordAudio": "audio/unit2/book.wav"
+        },
+        {
+          "id": "pen",
+          "word": "pen",
+          "label": "pen",
+          "image": "images/unit2/pen.jpg",
+          "wordAudio": "audio/unit2/pen.wav"
+        },
+        {
+          "id": "pencil",
+          "word": "pencil",
+          "label": "pencil",
+          "image": "images/unit2/pencil.jpg",
+          "wordAudio": "audio/unit2/pencil.wav"
+        },
+        {
+          "id": "desk",
+          "word": "desk",
+          "label": "desk",
+          "image": "images/unit2/desk.jpg",
+          "wordAudio": "audio/unit2/desk.wav"
+        },
+        {
+          "id": "chair",
+          "word": "chair",
+          "label": "chair",
+          "image": "images/unit2/chair.jpg",
+          "wordAudio": "audio/unit2/chair.wav"
+        },
+        {
+          "id": "bag",
+          "word": "bag",
+          "label": "bag",
+          "image": "images/unit2/bag.jpg",
+          "wordAudio": "audio/unit2/bag.wav"
+        },
+        {
+          "id": "notebook",
+          "word": "notebook",
+          "label": "notebook",
+          "image": "images/unit2/notebook.jpg",
+          "wordAudio": "audio/unit2/notebook.wav"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-book",
+          "sentenceAudio": "audio/unit2/book.wav",
+          "correctOptionId": "book"
+        },
+        {
+          "id": "q-pen",
+          "sentenceAudio": "audio/unit2/pen.wav",
+          "correctOptionId": "pen"
+        },
+        {
+          "id": "q-pencil",
+          "sentenceAudio": "audio/unit2/pencil.wav",
+          "correctOptionId": "pencil"
+        },
+        {
+          "id": "q-desk",
+          "sentenceAudio": "audio/unit2/desk.wav",
+          "correctOptionId": "desk"
+        },
+        {
+          "id": "q-chair",
+          "sentenceAudio": "audio/unit2/chair.wav",
+          "correctOptionId": "chair"
+        },
+        {
+          "id": "q-bag",
+          "sentenceAudio": "audio/unit2/bag.wav",
+          "correctOptionId": "bag"
+        },
+        {
+          "id": "q-notebook",
+          "sentenceAudio": "audio/unit2/notebook.wav",
+          "correctOptionId": "notebook"
+        }
+      ],
+      "quizPhase": {
+        "images": [
+          "images/unit2/scene-part-1.jpg",
+          "images/unit2/scene-part-2.jpg",
+          "images/unit2/scene-part-3.jpg"
+        ],
+        "questions": [
+          "PICTURE 1: What does the girl have?",
+          "PICTURE 2: What does the boy have?",
+          "PICTURE 3: What does the woman have?"
+        ],
+        "hint": "\"A _____\" のように答えると、より自然だよ！例：\"A desk\""
+      },
+      "conversation": {
+        "script": [
+          {
+            "speaker": "Teacher",
+            "text": "What do you have?"
+          },
+          {
+            "speaker": "Student",
+            "text": "I have a [word_choice]."
+          }
+        ],
+        "answerBanks": {
+          "word_choice": [
+            "book",
+            "pen",
+            "pencil",
+            "desk",
+            "chair",
+            "bag",
+            "notebook"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3",
+      "name": "Colors",
+      "icon": "🎨",
+
+      "optionBank": [
+        {
+          "id": "black-cat",
+          "image": "images/unit3/black-cat.jpg",
+          "label": "black cat",
+          "word": "black",
+          "wordAudio": "audio/unit3/black.wav"
+        },
+        {
+          "id": "blue-sea",
+          "image": "images/unit3/blue-sea.jpg",
+          "label": "blue sea",
+          "word": "blue",
+          "wordAudio": "audio/unit3/blue.wav"
+        },
+        {
+          "id": "green-leaf",
+          "image": "images/unit3/green-leaf.jpg",
+          "label": "green leaf",
+          "word": "green",
+          "wordAudio": "audio/unit3/green.wav"
+        },
+        {
+          "id": "orange",
+          "image": "images/unit3/orange-carrots.jpg",
+          "label": "orange carrots",
+          "word": "orange",
+          "wordAudio": "audio/unit3/orange.wav"
+        },
+        {
+          "id": "pink-donuts",
+          "image": "images/unit3/pink-donuts.jpg",
+          "label": "pink donuts",
+          "word": "pink",
+          "wordAudio": "audio/unit3/pink.wav"
+        },
+        {
+          "id": "purple-flower",
+          "image": "images/unit3/purple-flower.jpg",
+          "label": "purple flower",
+          "word": "purple",
+          "wordAudio": "audio/unit3/purple.wav"
+        },
+        {
+          "id": "red-strawberries",
+          "image": "images/unit3/red-strawberries.jpg",
+          "label": "red strawberries",
+          "word": "red",
+          "wordAudio": "audio/unit3/red.wav"
+        },
+        {
+          "id": "white-bear",
+          "image": "images/unit3/white-bear.jpg",
+          "label": "white bear",
+          "word": "white",
+          "wordAudio": "audio/unit3/white.wav"
+        },
+        {
+          "id": "yellow-lemon",
+          "image": "images/unit3/yellow-lemon.jpg",
+          "label": "yellow lemon",
+          "word": "yellow",
+          "wordAudio": "audio/unit3/yellow.wav"
+        }
+      ],
+
+      "questions": [
+        {
+          "sentenceText": "blue",
+          "sentenceAudio": "audio/unit3/blue.wav",
+          "correctOptionId": "blue-sea"
+        },
+        {
+          "sentenceText": "black",
+          "sentenceAudio": "audio/unit3/black.wav",
+          "correctOptionId": "black-cat"
+        },
+        {
+          "sentenceText": "red",
+          "sentenceAudio": "audio/unit3/red.wav",
+          "correctOptionId": "red-strawberries"
+        },
+        {
+          "sentenceText": "green",
+          "sentenceAudio": "audio/unit3/green.wav",
+          "correctOptionId": "green-leaf"
+        },
+        {
+          "sentenceText": "pink",
+          "sentenceAudio": "audio/unit3/pink.wav",
+          "correctOptionId": "pink-donuts"
+        },
+        {
+          "sentenceText": "purple",
+          "sentenceAudio": "audio/unit3/purple.wav",
+          "correctOptionId": "purple-flower"
+        },
+        {
+          "sentenceText": "yellow",
+          "sentenceAudio": "audio/unit3/yellow.wav",
+          "correctOptionId": "yellow-lemon"
+        },
+        {
+          "sentenceText": "red",
+          "sentenceAudio": "audio/unit3/white.wav",
+          "correctOptionId": "white-bear"
+        }
+      ],
+
+      "quizPhase": {
+        "images": [
+          "images/unit3/scene-part-1.jpg",
+          "images/unit3/scene-part-2.jpg",
+          "images/unit3/scene-part-3.jpg"
+        ],
+        "questions": [
+          "PICTURE 1: What color is the banana?",
+          "PICTURE 2: What color is the car?",
+          "PICTURE 3: What color is the sky?"
+        ],
+        "hint": "\"It's _____.\" のように答えると、より自然だよ！例：\"It's pink.\""
+      },
+
+      "conversation": {
+        "script": [
+          { "speaker": "Coach", "text": "What color do you like?" },
+          { "speaker": "You", "text": "I like [color]." }
+        ],
+        "answerBanks": {
+          "color": [
+            "black",
+            "blue",
+            "green",
+            "orange",
+            "pink",
+            "purple",
+            "red",
+            "white",
+            "yellow"
+          ]
+        }
+      }
+    }
+  ]
+}
